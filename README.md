@@ -5,17 +5,18 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.0-beta.24 · La planilla en palabras
+## Última versión: 0.3.0-beta.25 · Tu carrera de torneos
 
-La planilla deja la notación de ajedrez y escribe cada jugada con el dibujo de la pieza y en palabras, para que se lea sin saber notación. Las piezas del shogi coronan ahora como en el shogi: tú eliges. Y el Rey despojado gana la jugada de respuesta que tenía en el shatranj. Tus runs siguen tal como estaban.
+La run se vuelve una temporada de ajedrecista. Tienes un Elo que se queda entre runs, eliges cada torneo entre tres y juegas suizos de verdad contra un campo de rivales que también pasan por la tienda. Llegan cuatro torneos nuevos: la Copa, el Cerrado, el Open con invitado y el Clasificatorio. Las runs que ya empezaste siguen como estaban.
 
-**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.24)** · [notas completas](v0.3.0-beta.24/)
+**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.25)** · [notas completas](v0.3.0-beta.25/)
 
 En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
 «Source code» que agrega GitHub son las notas de este repo, no el juego.
 
 ## Versiones
 
+- [0.3.0-beta.25 · Tu carrera de torneos](v0.3.0-beta.25/) (2026-12-04)
 - [0.3.0-beta.24 · La planilla en palabras](v0.3.0-beta.24/) (2026-11-27)
 - [0.3.0-beta.23 · Prisioneros y embajada](v0.3.0-beta.23/) (2026-11-25)
 - [0.3.0-beta.22 · Mejoras de captura de las variantes](v0.3.0-beta.22/) (2026-11-24)
