@@ -5,17 +5,18 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.0-beta.25 · Tu carrera de torneos
+## Última versión: 0.3.0-beta.26 · Títulos y vitrina
 
-La run se vuelve una temporada de ajedrecista. Tienes un Elo que se queda entre runs, eliges cada torneo entre tres y juegas suizos de verdad contra un campo de rivales que también pasan por la tienda. Llegan cuatro torneos nuevos: la Copa, el Cerrado, el Open con invitado y el Clasificatorio. Las runs que ya empezaste siguen como estaban.
+Tu carrera ya tiene algo que mostrar. Con tu Elo subes de categoría hasta los títulos de la FIDE, cada torneo tiene su copa para tu vitrina y hay logros por ganarle al invitado. Además, el Elo de los rivales ahora se parece al de verdad, la tienda marca la rareza con los signos de la planilla y llegan tres estandartes de regla del shogi, el janggi y el makruk.
 
-**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.25)** · [notas completas](v0.3.0-beta.25/)
+**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.26)** · [notas completas](v0.3.0-beta.26/)
 
 En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
 «Source code» que agrega GitHub son las notas de este repo, no el juego.
 
 ## Versiones
 
+- [0.3.0-beta.26 · Títulos y vitrina](v0.3.0-beta.26/) (2026-12-11)
 - [0.3.0-beta.25 · Tu carrera de torneos](v0.3.0-beta.25/) (2026-12-04)
 - [0.3.0-beta.24 · La planilla en palabras](v0.3.0-beta.24/) (2026-11-27)
 - [0.3.0-beta.23 · Prisioneros y embajada](v0.3.0-beta.23/) (2026-11-25)
