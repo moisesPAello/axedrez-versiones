@@ -5,17 +5,18 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.0-beta.26 · Títulos y vitrina
+## Última versión: 0.3.0-beta.27 · Cada partida paga lo mismo
 
-Tu carrera ya tiene algo que mostrar. Con tu Elo subes de categoría hasta los títulos de la FIDE, cada torneo tiene su copa para tu vitrina y hay logros por ganarle al invitado. Además, el Elo de los rivales ahora se parece al de verdad, la tienda marca la rareza con los signos de la planilla y llegan tres estandartes de regla del shogi, el janggi y el makruk.
+Ahora cada partida te paga 3 monedas, la ganes, la empates o la pierdas: para llevarte el torneo cuentan los puntos, no las monedas. Rey ágil pasa a ser la regla de verdad del ajedrez camboyano, y las fichas de damas ahora son peones.
 
-**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.26)** · [notas completas](v0.3.0-beta.26/)
+**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.27)** · [notas completas](v0.3.0-beta.27/)
 
 En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
 «Source code» que agrega GitHub son las notas de este repo, no el juego.
 
 ## Versiones
 
+- [0.3.0-beta.27 · Cada partida paga lo mismo](v0.3.0-beta.27/) (2026-12-12)
 - [0.3.0-beta.26 · Títulos y vitrina](v0.3.0-beta.26/) (2026-12-11)
 - [0.3.0-beta.25 · Tu carrera de torneos](v0.3.0-beta.25/) (2026-12-04)
 - [0.3.0-beta.24 · La planilla en palabras](v0.3.0-beta.24/) (2026-11-27)
