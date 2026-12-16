@@ -51,4 +51,6 @@ La run se vuelve una temporada de ajedrecista. Tienes un Elo que se queda entre 
 - Tu pieza con **Botín creciente** muestra su marca también en la partida.
 - Las piezas que puedes elegir se marcan por las esquinas, para que se vea la pieza.
 
-**Para jugar:** descarga el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».
+**En el navegador:** juega en https://axedrez.moisespaello.dev, siempre con la última versión. Entra con tu correo de la prueba y el código que te llega.
+
+**Para descargar:** el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».

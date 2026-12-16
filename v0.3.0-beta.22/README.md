@@ -34,4 +34,6 @@ Cada una ocupa la ranura de captura.
 
 - **Estandartes que se gastan:** **Guardia de casa** y **Salida de caballo** dejan de valer cuando la pieza se mueve. Su ficha en la partida cuenta cuántas piezas lo llevan todavía ("1/2") y se apaga en 0, para ti y para el rival. Las marcas del tablero también se van cuando el efecto ya no vale.
 
-**Para jugar:** descarga el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».
+**En el navegador:** juega en https://axedrez.moisespaello.dev, siempre con la última versión. Entra con tu correo de la prueba y el código que te llega.
+
+**Para descargar:** el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».

@@ -17,4 +17,6 @@ Con tantas piezas de otros juegos, las cartas de conversión dejaban de servir: 
 - El Almanaque se puede ver **por juego o por clase**, y la ficha de cada pieza dice su clase.
 - Si te falta la pieza que pide una carta, la tienda te dice cuál ("Te falta: caballo.").
 
-**Para jugar:** descarga el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».
+**En el navegador:** juega en https://axedrez.moisespaello.dev, siempre con la última versión. Entra con tu correo de la prueba y el código que te llega.
+
+**Para descargar:** el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».

@@ -26,4 +26,6 @@ La planilla deja la notación de ajedrez y escribe cada jugada con el dibujo de 
 - **Los peones de todos los juegos** cuentan como peones para la regla de las 50 jugadas, y la **Bomba** ya no se los lleva. Tampoco se lleva la pieza que está en un seguro, y a la vecina con escudo solo le quita el escudo.
 - **Jugadas anticipadas:** ahora saben cómo se mueve cada pieza de cada juego, también las que cojean o disparan.
 
-**Para jugar:** descarga el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».
+**En el navegador:** juega en https://axedrez.moisespaello.dev, siempre con la última versión. Entra con tu correo de la prueba y el código que te llega.
+
+**Para descargar:** el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».

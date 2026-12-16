@@ -38,4 +38,6 @@ El juego ahora se llama **Axedrez**. Esta versión trae la venta de piezas en la
 - Lo que vende la tienda ahora se llama **mejoras** en todo el juego, también en el Almanaque.
 - La jirafa del Almanaque vuelve a moverse en su ficha.
 
-**Para jugar:** descarga el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».
+**En el navegador:** juega en https://axedrez.moisespaello.dev, siempre con la última versión. Entra con tu correo de la prueba y el código que te llega.
+
+**Para descargar:** el `.apk` en Android, o el `.zip` de Windows o Linux, en *Assets* al final de la release. Los «Source code» que agrega GitHub son las notas de este repo, no el juego. Windows avisa que no está firmado: toca «Más información» y después «Ejecutar de todos modos».

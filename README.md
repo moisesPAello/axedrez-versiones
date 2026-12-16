@@ -5,17 +5,19 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.0-beta.27 · Cada partida paga lo mismo
+## Última versión: 0.3.0-beta.28 · Partida rápida y tutorial
 
-Ahora cada partida te paga 3 monedas, la ganes, la empates o la pierdas: para llevarte el torneo cuentan los puntos, no las monedas. Rey ágil pasa a ser la regla de verdad del ajedrez camboyano, y las fichas de damas ahora son peones.
+Llega la partida rápida: un uno contra uno con mejoras repartidas y sin tienda, contra la máquina o contra otra persona. El duelo sale del juego y su lugar lo toma la partida rápida. También llega el tutorial «Aprende a jugar», una lista de todas las reglas en el almanaque, dos piezas nuevas de otros juegos y relojes sin incremento.
 
-**[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.27)** · [notas completas](v0.3.0-beta.27/)
+**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.28)** · [notas completas](v0.3.0-beta.28/)
 
-En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
+En el navegador, entra con tu correo de la prueba y el código que te llega; siempre está la
+última versión. En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
 «Source code» que agrega GitHub son las notas de este repo, no el juego.
 
 ## Versiones
 
+- [0.3.0-beta.28 · Partida rápida y tutorial](v0.3.0-beta.28/) (2026-12-15)
 - [0.3.0-beta.27 · Cada partida paga lo mismo](v0.3.0-beta.27/) (2026-12-12)
 - [0.3.0-beta.26 · Títulos y vitrina](v0.3.0-beta.26/) (2026-12-11)
 - [0.3.0-beta.25 · Tu carrera de torneos](v0.3.0-beta.25/) (2026-12-04)
