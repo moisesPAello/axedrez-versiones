@@ -5,11 +5,11 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.0-beta.28 · Partida rápida y tutorial
+## Última versión: 0.3.0-beta.29 · Retos entre amigos
 
-Llega la partida rápida: un uno contra uno con mejoras repartidas y sin tienda, contra la máquina o contra otra persona. El duelo sale del juego y su lugar lo toma la partida rápida. También llega el tutorial «Aprende a jugar», una lista de todas las reglas en el almanaque, dos piezas nuevas de otros juegos y relojes sin incremento.
+Ahora puedes retar a un amigo con un enlace y jugar una partida rápida por días, a tu ritmo. Además, el juego se actualiza solo, incluso en plena partida.
 
-**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.28)** · [notas completas](v0.3.0-beta.28/)
+**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.0-beta.29)** · [notas completas](v0.3.0-beta.29/)
 
 En el navegador, entra con tu correo de la prueba y el código que te llega; siempre está la
 última versión. En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
@@ -17,6 +17,7 @@ En el navegador, entra con tu correo de la prueba y el código que te llega; sie
 
 ## Versiones
 
+- [0.3.0-beta.29 · Retos entre amigos](v0.3.0-beta.29/) (2026-12-16)
 - [0.3.0-beta.28 · Partida rápida y tutorial](v0.3.0-beta.28/) (2026-12-15)
 - [0.3.0-beta.27 · Cada partida paga lo mismo](v0.3.0-beta.27/) (2026-12-12)
 - [0.3.0-beta.26 · Títulos y vitrina](v0.3.0-beta.26/) (2026-12-11)
