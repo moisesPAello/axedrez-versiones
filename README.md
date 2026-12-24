@@ -5,11 +5,11 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.1-beta.2 · Amigos en línea y retos
+## Última versión: 0.3.1-beta.3 · Navidad: juega contra Santa
 
-Ahora ves quién del grupo está conectado y lo retas desde ahí, sin pasarle un código. Además, la tienda estrena cartas y banderas, y la captura obligatoria ya no frena a todo tu ejército.
+Del 24 de diciembre al 6 de enero, Santa te espera en el inicio con cinco regalos y ocho caballos. También hay un torneo navideño, y lo que ganas se queda contigo todo el año. Además, los torneos estrenan carteles.
 
-**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.1-beta.2)** · [notas completas](v0.3.1-beta.2/)
+**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.1-beta.3)** · [notas completas](v0.3.1-beta.3/)
 
 En el navegador, entra con tu correo de la prueba y el código que te llega; siempre está la
 última versión. En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
@@ -17,6 +17,7 @@ En el navegador, entra con tu correo de la prueba y el código que te llega; sie
 
 ## Versiones
 
+- [0.3.1-beta.3 · Navidad: juega contra Santa](v0.3.1-beta.3/) (2026-12-23)
 - [0.3.1-beta.2 · Amigos en línea y retos](v0.3.1-beta.2/) (2026-12-22)
 - [0.3.1-beta.1 · Sonidos y varias partidas](v0.3.1-beta.1/) (2026-12-22)
 - [0.3.0-beta.29 · Retos entre amigos](v0.3.0-beta.29/) (2026-12-16)
