@@ -5,11 +5,11 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.1-beta.4 · El libro de axedrez
+## Última versión: 0.3.1-beta.5 · Todas las piezas, redibujadas
 
-El almanaque ahora es un libro, el inicio es un cartel con lo siguiente que toca hacer y el tutorial empieza por lo primero: el rey y cómo se gana. Si vienes del ajedrez y no conoces Axedrez, este es buen momento para empezar.
+Las piezas de todos los juegos tienen dibujo nuevo, hay dos piezas y dos estandartes más, y ahora se ve de un vistazo qué mejora lleva cada quien. Además, puedes agregar amigos.
 
-**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.1-beta.4)** · [notas completas](v0.3.1-beta.4/)
+**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.1-beta.5)** · [notas completas](v0.3.1-beta.5/)
 
 En el navegador, entra con tu correo de la prueba y el código que te llega; siempre está la
 última versión. En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
@@ -17,6 +17,7 @@ En el navegador, entra con tu correo de la prueba y el código que te llega; sie
 
 ## Versiones
 
+- [0.3.1-beta.5 · Todas las piezas, redibujadas](v0.3.1-beta.5/) (2026-12-25)
 - [0.3.1-beta.4 · El libro de axedrez](v0.3.1-beta.4/) (2026-12-24)
 - [0.3.1-beta.3 · Navidad: juega contra Santa](v0.3.1-beta.3/) (2026-12-23)
 - [0.3.1-beta.2 · Amigos en línea y retos](v0.3.1-beta.2/) (2026-12-22)
