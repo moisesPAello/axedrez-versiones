@@ -5,11 +5,11 @@ mejoras en una tienda entre partidas y juegas torneos contra rivales con estilos
 distintos. Además de las piezas clásicas, hay piezas de otros juegos de tablero
 (xiangqi, shogi, janggi, Tamerlán, damas) que se combinan en la misma partida.
 
-## Última versión: 0.3.1-beta.7 · La tienda es una baraja
+## Última versión: 0.3.1-beta.8 · Elige tu ejército
 
-La tienda se rehízo entera: las cartas salen de tu propia baraja, dos visitas llegan según lo que caiga en los dados y cada pieza lleva una sola mejora. Ahora importa más qué compras y en quién lo pones.
+Ya no empiezas siempre con el ajedrez. Antes de cada run y de cada partida rápida eliges una caja, y con ella vienen el ejército, el rey y las reglas de su juego. Tus rivales también traen los suyos.
 
-**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.1-beta.7)** · [notas completas](v0.3.1-beta.7/)
+**[Jugar en el navegador](https://axedrez.moisespaello.dev)** · **[Descargar](https://github.com/moisesPAello/axedrez-versiones/releases/tag/v0.3.1-beta.8)** · [notas completas](v0.3.1-beta.8/)
 
 En el navegador, entra con tu correo de la prueba y el código que te llega; siempre está la
 última versión. En la release, descarga el `.apk` en Android o el `.zip` de Windows o Linux. Los
@@ -17,6 +17,7 @@ En el navegador, entra con tu correo de la prueba y el código que te llega; sie
 
 ## Versiones
 
+- [0.3.1-beta.8 · Elige tu ejército](v0.3.1-beta.8/) (2027-01-01)
 - [0.3.1-beta.7 · La tienda es una baraja](v0.3.1-beta.7/) (2026-12-30)
 - [0.3.1-beta.6 · La run cabe en el teléfono](v0.3.1-beta.6/) (2026-12-29)
 - [0.3.1-beta.5 · Todas las piezas, redibujadas](v0.3.1-beta.5/) (2026-12-25)
